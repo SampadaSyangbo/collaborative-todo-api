@@ -1,0 +1,19 @@
+{
+  "name": "collaborative-todo-api",
+  "version": "1.0.0",
+  "description": "REST API for a shared to-do list using Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.24.13"
+  }
+}
